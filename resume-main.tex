@@ -1,0 +1,21 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+% ============================================================
+%  resume-main.tex —— 骨架文件（内容来自 content/*.md）
+%  改内容：编辑 content 目录下的 md，然后运行 python build_resume.py
+%  本文件固定为骨架，无需手动改内容
+% ============================================================
+\documentclass{ai_resume}
+
+% ---- 个人信息字段 + 模块开关（由 md 生成）----
+\input{content/preamble.gen.tex}
+
+\begin{document}
+
+% ---- 头部（姓名/联系方式/照片）----
+\makeheader
+
+% ---- 各模块正文（由 md 生成）----
+\input{content/body.gen.tex}
+
+\end{document}
