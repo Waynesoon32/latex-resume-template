@@ -1,0 +1,7 @@
+# 保持文件字节原样，避免 Windows 下 Git 自动转换换行导致编译或 bat 执行异常
+* -text
+
+# 二进制文件明确标注（图片/PDF）
+*.png binary
+*.jpg binary
+*.pdf binary

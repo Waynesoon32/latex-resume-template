@@ -1,0 +1,30 @@
+# LaTeX 编译中间文件
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+*.bbl
+*.blg
+
+# 自动生成的 LaTeX 内容文件（由 build_resume.py 重新生成）
+content/*.gen.tex
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 编辑器及系统临时文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 环境变量及本地凭据
+.env
+.env.*
