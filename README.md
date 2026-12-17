@@ -193,4 +193,4 @@ python -m unittest -v test_experience_indent
 
 本模板基于开源项目 [billryan/resume](https://github.com/billryan/resume)（MIT License）进行二次开发，保留其 `LICENSE` 文件与原作者许可声明。模板中使用的第三方字体（如 TeX Gyre 系列、系统自带的微软雅黑 / Noto CJK 等）各有其独立许可，未随本模板打包商业字体文件。
 
-本二次开发版本自身的再发布许可证**尚未确定**，待模板作者确认后再补充。在此之前，请尊重上游项目与各字体资源的原始许可。
+请尊重上游项目与各字体资源的原始许可。
