@@ -207,11 +207,13 @@
   \end{minipage}%
   % 照片：零高度放置（不撑行距），向上嵌入姓名行区域，
   % 使照片顶部≈姓名区、底部≈信息末行，恰好落在整个页眉高度内。
+  % 只设 height、不设 width → 按图片原始宽高比自动缩放，比例不变形；
+  % 外层 minipage 固定 \arPhotoW 宽占位，保证信息区排版不随图片宽度变化。
   \ifthenelse{\equal{\arPhotoPath}{}}{}{%
     \hfill\begin{minipage}[t]{\arPhotoW}
       \vspace{0pt}%
       \raisebox{\arPhotoRaise pt}[0pt][0pt]{%
-        \includegraphics[width=\arPhotoW, height=\arPhotoH]{\arPhotoPath}}%
+        \includegraphics[height=\arPhotoH]{\arPhotoPath}}%
     \end{minipage}%
   }%
   % 页眉到教育背景：只用标准模块间距，与其他模块均等（不再为照片留大空白）

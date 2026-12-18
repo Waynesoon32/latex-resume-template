@@ -10,7 +10,7 @@
 ## 字体
 
 - 西文字体 TeX Gyre Heros：由 TeX Live 提供，遵循 GUST 字体许可（请以 TeX Live 发行版内附许可为准）。
-- 中文字体 Microsoft YaHei / Noto Sans CJK SC：取自使用者本机或系统，**未随本模板打包**。
+- 中文字体 Microsoft YaHei / Noto Sans CJK SC。
   - Noto Sans CJK SC 为开源字体（SIL Open Font License）；
   - Microsoft YaHei 为微软公司字体，版权归微软所有，使用时请遵守其授权条款。
 
