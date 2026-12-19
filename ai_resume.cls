@@ -86,7 +86,7 @@
     \setCJKmainfont{FandolSong}%
   }%
 }
-\setmainfont{TeX Gyre Heros}% Helvetica 风格，与雅黑协调
+\setmainfont{Times New Roman}% 西文/数字用 Times New Roman（新罗马）
 
 % ============================================================
 % 三、全局样式与列表
